@@ -1,0 +1,126 @@
+.home {
+    display: block;
+    text-align: center;
+}
+#flip {
+    font-size: 26px;
+}
+#flan {
+    width: 350px;
+    border: 4px double;
+    color:#ac6d17;
+    border-radius: 15px;
+}
+#roll_top {
+    width: 400px;
+    border: 4px #7c444e double;
+    border-radius: 15px;
+}
+#cake_top{
+    width: 360px;
+    border: 4px #e3667c double;
+    border-radius: 15px;
+}
+.recipe_name {
+    text-decoration: underline;
+}
+.ingredients {
+    list-style: "\2610";
+}
+.make_bold {
+    font-weight: bold;  
+}
+.size_change {
+    font-size: 25px;
+}
+#flan_4 {
+    width: 450px;
+    border: 4px double;
+    color:#ac6d17;
+    border-radius: 15px;
+}
+#flan_2 {
+    width: 200px;
+}
+#flan_5 {
+    width: 375px;
+}
+#flan_3 {
+    width: 209px;
+}
+#cake_4 {
+    width:400px;
+    border: 4px #e3667c double;
+    border-radius: 15px;
+}
+.center_align {
+  text-align: center;
+    margin: auto;
+}
+.padding{
+    padding-right: 20px;
+}
+#cake_2 {
+    width:250px;
+}
+#cake_3 {
+    width:208px;
+}
+#cake_5 {
+    width:313px;
+}
+#roll_2 {
+    width:400px;
+    border: 4px #7c444e double;
+    border-radius: 15px;
+}
+#roll_3 {
+    width:200px;
+}
+#roll_4 {
+    width:300px;
+}
+#roll_5 {
+    width:300px;
+}
+.image_center {
+    display:block;
+    margin:auto;
+}
+.gallery {
+  margin-left: auto;
+  margin-right: auto;
+}
+#flan_body {
+    background-color: #ffdb95;
+}
+#roll_body {
+    background-color: #ffefd0;
+}
+#short_body {
+    background-color: #ffe3e3;
+}
+#Front {
+    background-color: #f8ebff;
+}
+#ing_eqp_cake {
+  margin-left: auto;
+  margin-right: auto;
+    border-bottom: double 4px #e3667c;
+    border-top: double 4px #e3667c;
+    border-radius: 15px;
+}
+#ing_eqp_roll {
+  margin-left: auto;
+  margin-right: auto;
+    border-bottom: double 4px #7c444e;
+    border-top: double 4px #7c444e;
+    border-radius: 15px;
+}
+#ing_eqp_flan {
+  margin-left: auto;
+  margin-right: auto;
+    border-bottom: double 4px #ac6d17;
+    border-top: double 4px #ac6d17;
+    border-radius: 15px;
+}
